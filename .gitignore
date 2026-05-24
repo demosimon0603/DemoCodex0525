@@ -1,0 +1,9 @@
+src/frontend/node_modules/
+src/frontend/dist/
+src/frontend/*.tsbuildinfo
+src/frontend/vite.config.js
+
+*.user
+*.suo
+bin/
+obj/

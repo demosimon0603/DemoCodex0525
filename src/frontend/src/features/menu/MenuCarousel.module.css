@@ -1,0 +1,113 @@
+.carouselShell {
+  position: relative;
+}
+
+.controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.controls button {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(73, 47, 25, 0.25);
+  border-radius: 999px;
+  color: #332015;
+  background: #fffaf0;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.controls button:hover,
+.controls button:focus-visible {
+  border-color: #9b5a2e;
+  background: #f7dfb4;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.carousel {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(17rem, 23rem);
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 0.25rem 0.25rem 1rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #9b5a2e #ead7b7;
+}
+
+.carousel:focus-visible {
+  outline: 3px solid rgba(155, 90, 46, 0.35);
+  outline-offset: 6px;
+}
+
+.menuCard {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  min-height: 13rem;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid rgba(82, 50, 26, 0.16);
+  border-radius: 8px;
+  background: #fffaf0;
+  box-shadow: 0 12px 28px rgba(51, 32, 21, 0.09);
+  scroll-snap-align: start;
+}
+
+.menuCard img {
+  width: 9.375rem;
+  height: 9.375rem;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #e6c88f;
+}
+
+.menuCard p:first-child {
+  margin: 0 0 0.4rem;
+  color: #8a2f1a;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.menuCard h3 {
+  margin: 0;
+  color: #2f1f17;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.menuCard span {
+  display: block;
+  margin: 0.5rem 0;
+  color: #6c3d1c;
+  font-weight: 800;
+}
+
+.menuCard p:last-child {
+  margin: 0;
+  color: #5e5147;
+  line-height: 1.65;
+}
+
+@media (max-width: 640px) {
+  .controls {
+    justify-content: flex-start;
+  }
+
+  .carousel {
+    grid-auto-columns: minmax(16rem, 85vw);
+  }
+
+  .menuCard {
+    grid-template-columns: 1fr;
+  }
+}
